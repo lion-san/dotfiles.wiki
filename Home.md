@@ -7,6 +7,25 @@
 
 `git clone https://github.com/Shougo/vimproc ~/.vim/bundle/vimproc`
 
+mv ~/.vim ~/dotfiles/vimfiles
+
+ln -Fis ~/dotfiles/.vimrc ~/.vimrc
+
+ln -Fis ~/dotfiles/vimfiles ~/.vim
+
+## vim install
+sudo apt-get install vim
+
+## Error
+vimproc's DLL: "/home/yokoi/dotfiles/vimfiles/bundle/vimproc/autoload/vimproc_linux64.so" is not fou
+nd.  Please read :help vimproc and make it.
+
+ cd /yokoi/.vim/bundle/vimproc
+ make
+
+## NeoBundleInstall
+:NeoBundleInstall
+
 ## neobundle#rc()がdeprecated functionになる場合
 
 `call neobundle#begin(expand('~/.vim/bundle/'))`
@@ -24,6 +43,7 @@ http://qiita.com/musclemikiya/items/58edc801264aca151446
 
 http://qiita.com/jnchito/items/5141b3b01bced9f7f48f
 
+http://d.hatena.ne.jp/pospome/mobile?date=20140906
 
 
 # For Firefox with emacs
