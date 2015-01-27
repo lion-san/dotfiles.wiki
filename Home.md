@@ -45,6 +45,8 @@ http://qiita.com/jnchito/items/5141b3b01bced9f7f48f
 
 http://d.hatena.ne.jp/pospome/mobile?date=20140906
 
+### For colorscheme
+http://vimblog.hatenablog.com/entry/vimrc_colorscheme
 
 # For Firefox with emacs
 
